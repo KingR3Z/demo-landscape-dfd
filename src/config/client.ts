@@ -45,12 +45,8 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Abid Javed", rating: 5, text: "The guys at DFD did a brilliant job for me. Had my back garden landscaped which included a patio, stairs, fresh turf, fence and a stone wall. At the front of my house they also built a new stone wall, new driveway and installed an electric gate. No hassle from any of them, communication was brilliant and only requested payment once segments of work had been done. Perfect management of the whole project; what you want when you’re busy yourself.", date: "a day ago" },
+    { name: "Cole B", rating: 5, text: "We recently had our garden transformed by DFD and are over the moon with the end results! We was unhappy with our garden due to uneven surfaces and not enough patio space for any kind of furniture or children’s toys. Our garden was not ideal for our daughter to enjoy outside activities and it is now fully accessible so she can play all day long with all of her toys. From the beginning to end workers on site kept a tidy workspace and made it as clean as possible at the end of a working day.  The lads on site were friendly, polite and had a good laugh with the family the whole time and if ever any small problems was back on the job to correct within a day.  Dan was always on hand to answer any questions and was able to source any materials we wanted to add last minute without any problems.  Couldn’t recommend these guys enough! Will definitely be using DFD for any future projects as I know landscaping isn’t just we’re they perform there magic!", date: "8 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Landscape DFD | Professional Landscape Designer in Sheffield",
